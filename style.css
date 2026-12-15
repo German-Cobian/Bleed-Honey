@@ -277,6 +277,46 @@ li {
   box-sizing: border-box;
 }
 
+/* =====================================
+   WEBSITE VISITS COUNTER
+   ===================================== */
+
+.visit-counter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    margin: 40px auto 20px;
+    padding: 18px 24px;
+
+    max-width: 220px;
+
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+
+    background-color: #f7f7f7;
+    color: #333333;
+
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.counter-label {
+    margin-bottom: 8px;
+
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+
+    color: #666666;
+}
+
+.counter-number {
+    font-size: 16px;
+    font-weight: bold;
+}
+
 /* Responsivity */
 
 @media screen and (max-width: 800px) {

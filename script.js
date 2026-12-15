@@ -487,3 +487,41 @@ openButton8.addEventListener("click", function () {
         popup8.remove();
     });
 });
+
+// =====================================
+// GOOGLE ANALYTICS CONFIGURATION
+// =====================================
+
+const GA_MEASUREMENT_ID = "G-1NS108Z2D4";
+
+// Load Google's tracking library
+const analyticsScript = document.createElement("script");
+
+analyticsScript.async = true;
+analyticsScript.src =
+    `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`;
+
+document.head.appendChild(analyticsScript);
+
+// Initialize Google Analytics
+window.dataLayer = window.dataLayer || [];
+
+function gtag() {
+    window.dataLayer.push(arguments);
+}
+
+gtag("js", new Date());
+gtag("config", GA_MEASUREMENT_ID);
+
+
+// =====================================
+// VISITS COUNTER DISPLAY
+// =====================================
+
+document.addEventListener("DOMContentLoaded", function () {
+    const counter = document.getElementById("visit-count");
+
+    if (counter) {
+        counter.textContent = "Tracking enabled";
+    }
+});
